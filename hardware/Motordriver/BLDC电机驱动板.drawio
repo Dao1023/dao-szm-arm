@@ -1,0 +1,19 @@
+<mxfile host="Electron">
+  <diagram name="第 1 页" id="JxKDDNzTleH25dF9biPk">
+    <mxGraphModel dx="1403" dy="865" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="GwEEThzexgih-ytTJqs7-1" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="STM32G474" vertex="1">
+          <mxGeometry height="80" width="80" x="160" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="GwEEThzexgih-ytTJqs7-8" parent="1" style="verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.mosfets1.mosfet_ic_n;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="80" width="70" x="510" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="GwEEThzexgih-ytTJqs7-9" parent="1" style="verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.mosfets1.mosfet_ic_n;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="80" width="70" x="510" y="360" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
