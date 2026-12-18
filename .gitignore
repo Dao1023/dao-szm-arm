@@ -3,4 +3,5 @@ hardware/**/_autosave-*
 hardware/**/~*.lck
 hardware/**/*-backups/
 hardware/**/fp-info-cache
+hardware/**/*.kicad_prl
 hardware/**/*.drawio.bkp
